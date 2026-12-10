@@ -1,0 +1,5 @@
+# Software bill of materials
+
+`sbom.cdx.json` is a deterministic CycloneDX 1.6 inventory of the tracked Python source and shipped executable, library and ZIP files, plus identified direct runtime and build requirements. It records each shipped file's SHA-256 without executing it. Python 2.7 is inferred from the source and bundled DLL; exact patch and other binary component versions are not established. The imported py2exe build dependency and external Windows WMIC command are unpinned. The ZIP and executables are opaque file components: their internal modules and transitive dependencies have not been resolved. The inventory does not represent the installed environment, OS packages or CI tools and is not a vulnerability assessment.
+
+When tracked inputs change, review their contents and dependency implications, update the reviewed hashes and inventory in `scripts/generate_sbom.py`, regenerate the SBOM, and commit both. New tracked files fail the check until explicitly reviewed. Run `python3 scripts/generate_sbom.py --check` to verify the committed file. CI enforces this check for pull requests.
