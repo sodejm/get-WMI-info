@@ -1,0 +1,420 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "repository:sodejm/get-WMI-info",
+      "name": "get-WMI-info",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sodejm/get-WMI-info"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "file:exe/API-MS-Win-Core-LocalRegistry-L1-1-0.dll",
+      "name": "exe/API-MS-Win-Core-LocalRegistry-L1-1-0.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "120acf5a7ec453ed4d85e6ba2153729ba6ba531d4be92eaa25ceb566f5f1ffe7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/API-MS-Win-Core-ProcessThreads-L1-1-0.dll",
+      "name": "exe/API-MS-Win-Core-ProcessThreads-L1-1-0.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dc18c40b75e849c6a2b032939f0da77f39f49393bbda7d01897ec88e74f404c5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/API-MS-Win-Security-Base-L1-1-0.dll",
+      "name": "exe/API-MS-Win-Security-Base-L1-1-0.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3a8e97f9ed0ed3795942d3ffc1ee5203742b7594ddb7dc2310c9b0750136c03a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/KERNELBASE.dll",
+      "name": "exe/KERNELBASE.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eae54b09fca7d9a7f26bf3cc30ecdf0e58555f21dea1a6a3f1d58554dbe86598"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/POWRPROF.dll",
+      "name": "exe/POWRPROF.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d926530c659ddaf80770663f46f1efd94ffb4aab475c4e3367cb531af4a734e1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/_ctypes.pyd",
+      "name": "exe/_ctypes.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d14315cf03aa7d96b714bfc13f7990ec245d205e4a5f9f002d2805e369199239"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/_hashlib.pyd",
+      "name": "exe/_hashlib.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f8a2f7fe1a702521706fcbe82592ac24e8c897f5bf47f798122dbd0b109c2a6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/_socket.pyd",
+      "name": "exe/_socket.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "235cc97584c3d31e5f3146121f64699d30cf372a86868ea755a9a0afa6c56144"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/_ssl.pyd",
+      "name": "exe/_ssl.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "360b506df81ffc0b49ac15924314fa549084227b998b202572eed90b695dfd3a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/bz2.pyd",
+      "name": "exe/bz2.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2e54bdd269ceaba1368298407245787de76f25210fed08e3338de9f8a579dcf7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/get_wmi_info.exe",
+      "name": "exe/get_wmi_info.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8fec41774646c68c46cc05c6ca53fd4d8c08dcf3b71d77d035b91c4228baa4b6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/library.zip",
+      "name": "exe/library.zip",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ddcd528a68846d51c82ccb0f541ea9bbd5acb1f287a87291cdc525e68db50f7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/msvcr90.dll",
+      "name": "exe/msvcr90.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ed0170d3de86da33e02bfa1605eec8ff6010583481b1c530843867c1939d2185"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/netscan.exe",
+      "name": "exe/netscan.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cb112c55da9474077d76aa38084c011372d39a4dc52bc1c9f8115afabd069347"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/python27.dll",
+      "name": "exe/python27.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dd0777b494170d479af2ec1996679f1a2585b758bb151cf95b719fd8d4f1d20c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/pywintypes27.dll",
+      "name": "exe/pywintypes27.dll",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aea2a3429fcba45637832577db9b32dde2a4929cad7114410a6c6990409be477"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/select.pyd",
+      "name": "exe/select.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "edccb048476f4b029eb3e675b16e0cfbe0bbc4d795977e4c7fcf6ae520d453f1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/unicodedata.pyd",
+      "name": "exe/unicodedata.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "babac4908787ca7b033e8fa1612e04dea5456bcc97714e732138ddeb3888cd1b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/w9xpopen.exe",
+      "name": "exe/w9xpopen.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1a4173ad49485b79cf47522ec0ee792f0c20b1c0be652d2bf34bbe90c555f933"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/win32api.pyd",
+      "name": "exe/win32api.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f8032e09d9b5146edd352bc94b65b3fe43f03f9e5e0417cbcb163639f954491d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:exe/win32evtlog.pyd",
+      "name": "exe/win32evtlog.pyd",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8cc805b195ca573f0760d2a1c29a3e6cac95b4dfda6fc676056d21ee5b8b2bde"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:python/get_wmi_info.py",
+      "name": "python/get_wmi_info.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bed0152f0bd5296c513bceb3ed829cb153faa0efe9a29baeff94b177e4495ed8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:python/netscan.exe",
+      "name": "python/netscan.exe",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cb112c55da9474077d76aa38084c011372d39a4dc52bc1c9f8115afabd069347"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:python/setup.py",
+      "name": "python/setup.py",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "69b7a9a3edfff83414e19f31147e05c1a6cb4733c176674f80196e956e76ae2c"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "runtime:python2.7",
+      "name": "Python",
+      "version": "2.7",
+      "description": "Runtime family inferred from shipped python27.dll and Python 2 source; exact patch version unknown."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/py2exe",
+      "name": "py2exe",
+      "purl": "pkg:pypi/py2exe",
+      "description": "Build dependency imported by setup.py; version unpinned."
+    },
+    {
+      "type": "application",
+      "bom-ref": "tool:wmic",
+      "name": "WMIC",
+      "description": "External Windows command invoked by the application; version unknown."
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "repository:sodejm/get-WMI-info",
+      "dependsOn": [
+        "file:exe/API-MS-Win-Core-LocalRegistry-L1-1-0.dll",
+        "file:exe/API-MS-Win-Core-ProcessThreads-L1-1-0.dll",
+        "file:exe/API-MS-Win-Security-Base-L1-1-0.dll",
+        "file:exe/KERNELBASE.dll",
+        "file:exe/POWRPROF.dll",
+        "file:exe/_ctypes.pyd",
+        "file:exe/_hashlib.pyd",
+        "file:exe/_socket.pyd",
+        "file:exe/_ssl.pyd",
+        "file:exe/bz2.pyd",
+        "file:exe/get_wmi_info.exe",
+        "file:exe/library.zip",
+        "file:exe/msvcr90.dll",
+        "file:exe/netscan.exe",
+        "file:exe/python27.dll",
+        "file:exe/pywintypes27.dll",
+        "file:exe/select.pyd",
+        "file:exe/unicodedata.pyd",
+        "file:exe/w9xpopen.exe",
+        "file:exe/win32api.pyd",
+        "file:exe/win32evtlog.pyd",
+        "file:python/get_wmi_info.py",
+        "file:python/netscan.exe",
+        "file:python/setup.py",
+        "pkg:pypi/py2exe",
+        "runtime:python2.7",
+        "tool:wmic"
+      ]
+    },
+    {
+      "ref": "file:exe/API-MS-Win-Core-LocalRegistry-L1-1-0.dll"
+    },
+    {
+      "ref": "file:exe/API-MS-Win-Core-ProcessThreads-L1-1-0.dll"
+    },
+    {
+      "ref": "file:exe/API-MS-Win-Security-Base-L1-1-0.dll"
+    },
+    {
+      "ref": "file:exe/KERNELBASE.dll"
+    },
+    {
+      "ref": "file:exe/POWRPROF.dll"
+    },
+    {
+      "ref": "file:exe/_ctypes.pyd"
+    },
+    {
+      "ref": "file:exe/_hashlib.pyd"
+    },
+    {
+      "ref": "file:exe/_socket.pyd"
+    },
+    {
+      "ref": "file:exe/_ssl.pyd"
+    },
+    {
+      "ref": "file:exe/bz2.pyd"
+    },
+    {
+      "ref": "file:exe/get_wmi_info.exe"
+    },
+    {
+      "ref": "file:exe/library.zip"
+    },
+    {
+      "ref": "file:exe/msvcr90.dll"
+    },
+    {
+      "ref": "file:exe/netscan.exe"
+    },
+    {
+      "ref": "file:exe/python27.dll"
+    },
+    {
+      "ref": "file:exe/pywintypes27.dll"
+    },
+    {
+      "ref": "file:exe/select.pyd"
+    },
+    {
+      "ref": "file:exe/unicodedata.pyd"
+    },
+    {
+      "ref": "file:exe/w9xpopen.exe"
+    },
+    {
+      "ref": "file:exe/win32api.pyd"
+    },
+    {
+      "ref": "file:exe/win32evtlog.pyd"
+    },
+    {
+      "ref": "file:python/get_wmi_info.py"
+    },
+    {
+      "ref": "file:python/netscan.exe"
+    },
+    {
+      "ref": "file:python/setup.py"
+    },
+    {
+      "ref": "runtime:python2.7"
+    },
+    {
+      "ref": "pkg:pypi/py2exe"
+    },
+    {
+      "ref": "tool:wmic"
+    }
+  ]
+}
